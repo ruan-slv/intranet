@@ -1,0 +1,14 @@
+name: intranet_monorepo
+
+packages:
+  - apps/**
+  - packages/**
+
+scripts:
+  analyze:
+    run: melos exec -- dart analyze .
+    description: Executa o analisador estático em todos os pacotes.
+  
+  test:
+    run: melos exec --dir-exists="test" -- dart test
+    description: Executa os testes em todos os pacotes que possuem pasta test.
