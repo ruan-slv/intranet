@@ -5,4 +5,3 @@ library;
 
 export 'src/shared_models_base.dart';
 export 'src/user.dart';
-// TODO: Export any libraries intended for clients of this package.
